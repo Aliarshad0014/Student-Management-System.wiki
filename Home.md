@@ -1,1 +1,10 @@
-Welcome to the Student-Management-System wiki!
+![Screenshot 2024-05-01 165955](https://github.com/Aliarshad0014/Student-Management-System/assets/130868985/6fa10faa-70b8-49aa-bfb5-24ecca7cbd50)
+![Screenshot 2024-05-01 165919](https://github.com/Aliarshad0014/Student-Management-System/assets/130868985/e81ad7f7-8ece-4c12-8655-fa153a664786)
+![image](https://github.com/Aliarshad0014/Student-Management-System/assets/130868985/a683d33e-dea8-4cc2-b501-f21ae236cc90)
+![image](https://github.com/Aliarshad0014/Student-Management-System/assets/130868985/9226ac05-46c3-4592-b445-14d5ec703dc3)
+![image](https://github.com/Aliarshad0014/Student-Management-System/assets/130868985/7be4e307-821b-4e2c-8675-963d2d3a6388)
+![image](https://github.com/Aliarshad0014/Student-Management-System/assets/130868985/254cfba7-fb42-4aeb-a14b-7e911f8141f6)
+![image](https://github.com/Aliarshad0014/Student-Management-System/assets/130868985/c8b2b9f3-08b2-4703-8a29-50c2709d7054)
+![image](https://github.com/Aliarshad0014/Student-Management-System/assets/130868985/8a24a1cf-56de-4379-8e48-b003728847d9)
+![image](https://github.com/Aliarshad0014/Student-Management-System/assets/130868985/02f8a006-180c-4925-830f-955c0723e0e5)
+![image](https://github.com/Aliarshad0014/Student-Management-System/assets/130868985/e9014f57-e35e-473a-98f0-bc01de21a110)
