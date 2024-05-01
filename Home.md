@@ -8,3 +8,5 @@
 ![image](https://github.com/Aliarshad0014/Student-Management-System/assets/130868985/8a24a1cf-56de-4379-8e48-b003728847d9)
 ![image](https://github.com/Aliarshad0014/Student-Management-System/assets/130868985/02f8a006-180c-4925-830f-955c0723e0e5)
 ![image](https://github.com/Aliarshad0014/Student-Management-System/assets/130868985/e9014f57-e35e-473a-98f0-bc01de21a110)
+![image](https://github.com/Aliarshad0014/Student-Management-System/assets/130868985/39b72d96-a691-46f1-a989-99d291ed6b04)
+![image](https://github.com/Aliarshad0014/Student-Management-System/assets/130868985/a8a74e75-9dd7-4ab7-8680-422029884008)
